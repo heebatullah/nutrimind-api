@@ -1,0 +1,8 @@
+com/nutrimind/controller/FoodController.class
+com/nutrimind/NutriMindApplication.class
+com/nutrimind/service/FoodService.class
+com/nutrimind/model/Food.class
+com/nutrimind/service/GeminiService.class
+com/nutrimind/model/NutriReport.class
+com/nutrimind/controller/FoodController$AnalyzeRequest.class
+com/nutrimind/repository/FoodRepository.class
